@@ -64,49 +64,63 @@ I'm passionate about software development, technology, and problem-solving. I en
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
-### 🌐 My Portfolio
+### 🎓 UniConnect
 
-Personal portfolio website showcasing my work and skills.
+University-focused application project.
 
-<a href="https://github.com/ShashithN13/my-portfolio">View Repository →</a>
+<a href="https://github.com/Thineth1456/UniConnect">
+  <img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </td>
-<td width="50%">
 
-### 🌦️ SkyCast Weather App
+<td width="50%" align="center">
 
-A weather application project.
+### ✊ RockPaperSnap
 
-<a href="https://github.com/ShashithN13/skycast-weather-app">View Repository →</a>
+Interactive Rock Paper Scissors game project.
+
+<a href="https://github.com/ShashithN13/RockPaperSnap">
+  <img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
-### 🎓 StudentHub
+### 🚗 GarageConnect
 
-A student-focused application project.
+Garage-related application project.
 
-<a href="https://github.com/ShashithN13/StudentHub">View Repository →</a>
+<a href="https://github.com/ShashithN13/GarageConnect">
+  <img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </td>
-<td width="50%">
 
-### 💡 FortuneTeller
+<td width="50%" align="center">
 
-An interactive application project.
+### 👨‍💼 Employee Manager
 
-<a href="https://github.com/ShashithN13/FortuneTeller">View Repository →</a>
+Employee management application using Spring Boot.
+
+<a href="https://github.com/ShashithN13/employee-manager-springboot">
+  <img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
