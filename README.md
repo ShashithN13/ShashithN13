@@ -4,7 +4,9 @@
 
 <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shashith%20Nimsara&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Lifelong%20Learner&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=Shashith%20Nimsara\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Lifelong%20Learner\&descAlignY=60\&descSize=16)" width="100%"/>
 
-<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+I)'m+Shashith+Nimsara+%F0%9F%91%8B;Undergraduate+%40+University+of+Kelaniya;Aspiring+Software+Developer;Building+Ideas+Into+Reality+%F0%9F%9A%80" /> </a>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Shashith+Nimsara+%F0%9F%91%8B;Undergraduate+%40+University+of+Kelaniya;Aspiring+Software+Developer;Building+Ideas+Into+Reality+%F0%9F%9A%80" />
+</a>
 
 <br/>
 
@@ -127,9 +129,10 @@ An interactive application project.
 
 <div align="center">
 
-<a href="[https://github.com/ShashithN13](https://github.com/ShashithN13)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/ShashithN13">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<!-- Add your LinkedIn and Email links here -->
 
 <br/><br/>
 
